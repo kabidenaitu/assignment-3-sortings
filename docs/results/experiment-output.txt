@@ -1,0 +1,39 @@
+=== Sorting and Searching Benchmark ===
+
+Array size: 10
+Sort (random input):
+  Basic Sort  (Bubble):    12625
+  Advanced    (Merge):     4750
+Sort (already sorted input):
+  Basic Sort  (Bubble):    375
+  Advanced    (Merge):     1708
+Binary Search on sorted input:
+  Hit (target=8530):   1500
+  Miss (target=15010):  250
+
+Sample array (before sort), size=10:
+[ 7088, 9851, 8870, 5552, 8530, 1584, 8374, 9980, 4036, 9571 ]
+Sample array (after Merge sort):
+[ 1584, 4036, 5552, 7088, 8374, 8530, 8870, 9571, 9851, 9980 ]
+
+Array size: 100
+Sort (random input):
+  Basic Sort  (Bubble):    76500
+  Advanced    (Merge):     20917
+Sort (already sorted input):
+  Basic Sort  (Bubble):    1041
+  Advanced    (Merge):     56750
+Binary Search on sorted input:
+  Hit (target=5131):   1917
+  Miss (target=15100):  8042
+
+Array size: 1000
+Sort (random input):
+  Basic Sort  (Bubble):    2033459
+  Advanced    (Merge):     159417
+Sort (already sorted input):
+  Basic Sort  (Bubble):    2125
+  Advanced    (Merge):     35625
+Binary Search on sorted input:
+  Hit (target=4779):   667
+  Miss (target=16000):  250
